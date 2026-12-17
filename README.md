@@ -75,6 +75,7 @@ The tests run the scripts against a small local mock of the API (`test/mock-vidp
 - Quick start: https://vidplate.app/developers/docs/quick-start
 - API reference: https://vidplate.app/developers/docs/reference
 - OpenAPI: https://api.vidplate.app/v1/openapi.json
+- Try it in Postman: https://www.postman.com/vidplate/vidplate (fork the VidPlate API collection and environment, then set `api_key` to your test key)
 - Webhooks: https://vidplate.app/developers/docs/webhooks
 
 MIT licence. See `LICENSE`.
