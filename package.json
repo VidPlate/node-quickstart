@@ -1,0 +1,19 @@
+{
+  "name": "vidplate-node-quickstart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render a VidPlate video template from Node.js with @vidplate/api, then poll or receive a signed webhook.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "render": "node src/render.mjs",
+    "webhooks": "node src/webhook-server.mjs",
+    "test": "node --test test/quickstart.test.mjs"
+  },
+  "dependencies": {
+    "@vidplate/api": "^0.3.0"
+  }
+}
